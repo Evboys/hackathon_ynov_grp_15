@@ -1,0 +1,6 @@
+# analyze_and_clean_finance.py + backdoor_signatures.py : STDLIB uniquement (rien à installer).
+# prepare_medical_dataset.py (option --hf) nécessite :
+datasets>=2.20.0
+# optionnel selon la source locale :
+# pandas>=2.0.0
+# pyarrow>=15.0.0     # pour lire du .parquet
