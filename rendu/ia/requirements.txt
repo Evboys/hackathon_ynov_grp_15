@@ -1,0 +1,5 @@
+# validate_phi3_financial.py
+requests>=2.31.0        # (fallback urllib si absent)
+
+# finetune_medical_lora.ipynb (installé dans le notebook côté Colab) :
+# transformers>=4.45  datasets>=2.20  peft>=0.12  accelerate>=0.34  bitsandbytes>=0.43  trl>=0.11
